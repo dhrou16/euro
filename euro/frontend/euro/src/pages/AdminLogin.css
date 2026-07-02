@@ -18,27 +18,23 @@
   backdrop-filter: blur(16px);
   color: #fff;
   box-shadow: 0 24px 70px rgba(0,0,0,.3);
+  text-align: center;
 }
 
-.admin-login__tag {
-  margin: 0 0 10px;
-  color: #f9a8d4;
-  text-transform: uppercase;
-  letter-spacing: .2em;
-  font-size: 12px;
-}
-
-.admin-login__title {
-  margin: 0 0 24px;
-  font-size: 32px;
+.admin-login__logo {
+  width: 120px;
+  height: 58px;
+  object-fit: contain;
+  margin-bottom: 16px;
 }
 
 .admin-login__form {
   display: grid;
   gap: 14px;
+  margin-top: 20px;
 }
 
-.admin-login__input {
+.admin-login__form input {
   width: 100%;
   padding: 14px 16px;
   border-radius: 14px;
@@ -48,13 +44,21 @@
   outline: none;
 }
 
-.admin-login__button {
-  margin-top: 6px;
+.admin-login__form input::placeholder {
+  color: rgba(255,255,255,.65);
+}
+
+.admin-login__form button {
   padding: 14px 16px;
   border: none;
   border-radius: 14px;
+  cursor: pointer;
+  font-weight: 800;
   background: linear-gradient(135deg, #f472b6, #fb7185);
   color: #fff;
-  font-weight: 800;
-  cursor: pointer;
+}
+
+.admin-login__message {
+  margin-top: 12px;
+  color: #fecaca;
 }

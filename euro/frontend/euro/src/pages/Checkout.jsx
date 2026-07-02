@@ -1,8 +1,8 @@
 export default function Checkout() {
   return (
-    <main style={{ padding: "32px" }}>
+    <main style={{ padding: "28px", color: "#fff", background: "#0b1020", minHeight: "100vh" }}>
       <h1>Checkout</h1>
-      <p>Your cart and order form will appear here.</p>
+      <p>Your cart page.</p>
     </main>
   );
 }

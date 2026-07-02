@@ -1,0 +1,67 @@
+.user-login {
+  min-height: calc(100vh - 82px);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top, rgba(244, 114, 182, 0.22), transparent 35%),
+    linear-gradient(135deg, #0f172a, #111827);
+}
+
+.user-login__card {
+  width: 100%;
+  max-width: 430px;
+  padding: 34px;
+  border-radius: 26px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.1);
+  backdrop-filter: blur(16px);
+  color: #fff;
+  box-shadow: 0 24px 70px rgba(0,0,0,.3);
+  text-align: center;
+}
+
+.user-login__logo {
+  width: 120px;
+  height: 58px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
+
+.user-login__form {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.user-login__form input,
+.google-btn {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.06);
+  color: #fff;
+  outline: none;
+}
+
+.user-login__form input::placeholder {
+  color: rgba(255,255,255,.65);
+}
+
+.user-login__form button,
+.google-btn {
+  cursor: pointer;
+  font-weight: 800;
+  border: none;
+  background: linear-gradient(135deg, #f472b6, #fb7185);
+}
+
+.google-btn {
+  margin-top: 12px;
+}
+
+.user-login__message {
+  margin-top: 12px;
+  color: #fecaca;
+}
